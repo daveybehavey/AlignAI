@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "AlignAI",
+    "slug": "alignai",
+    "version": "0.1.0",
+    "scheme": "alignai",
+    "platforms": ["ios", "android"],
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#0B1215"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1215"
+      }
+    },
+    "plugins": ["expo-router"],
+    "extra": {
+      "router": {
+        "origin": "manual"
+      }
+    }
+  }
+}
